@@ -3,8 +3,8 @@
 - 🔭 Atualmente estou cursando faculdade de engenharia de software
 - ♨️ Estou estudando Java, JavaScript, HTML e CSS
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=heitorsirianitoledo&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=heitorsirianitoledo&layout=compact&theme=dark)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=heitorsirianitoledo&show_icons=true&theme=dark)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=heitorsirianitoledo&layout=compact&theme=dark)
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png" alt="Logo Java" width="50" height="50" />
